@@ -4,4 +4,4 @@ SCRUM MASTER-Daniel
 
 PRODUCT OWNER- Samuel  
 
-TEAM MEMBERS-Arman, Jacob  
+TEAM MEMBERS-Arman aka Based FOB, Jacob  
