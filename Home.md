@@ -1,5 +1,5 @@
 Welcome to Project Awesome wiki!
 
-SCRUM MASTER-Daniel 
-PRODUCT OWNER- Samuel
-TEAM MEMBERS-Arman, Jacob
+SCRUM MASTER-Daniel\n 
+PRODUCT OWNER- Samuel\n
+TEAM MEMBERS-Arman, Jacob\n
