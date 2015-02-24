@@ -1,4 +1,4 @@
->#Welcome to Project *Awesome* wiki!
+>#Welcome to [Project *Awesome*](https://github.com/syeaw0/CS1C---Class-Project-Warehouse/wiki) wiki!
  
 * **PRODUCT OWNER -** Samuel  
 
