@@ -4,7 +4,9 @@
 
 * **SCRUM MASTER -** Daniel  
 
-* **TEAM MEMBERS -** Arman aka Based FOB, Jacob  
+* **BASED FOB -** Arman 
+
+* **TEAM MEMBER -** Jacob  
 
 
 
