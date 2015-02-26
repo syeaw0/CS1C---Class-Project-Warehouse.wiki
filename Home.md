@@ -13,4 +13,4 @@
 --------
 > *"Ralph's Membership RipOff"* - *IGN*  
 > *"It's like Skyrim with code blocks"* - *Machinima*  
-> *"Who the hell decided to come up with this program, FML"* - *Dan*  
+> *"SCRUM MASTER AT WORK HERE, REDEFINING CAPITALIZATION ERRORS *cougharmancough*"* - *Dan*  
