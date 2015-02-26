@@ -2,7 +2,7 @@
  
 * **PRODUCT OWNER -** Samuel  
 
-* **SCRUM MASTER -** Daniel  
+* **SCRUM MASTER @WORK -** Daniel  
 
 * **BASED FOB -** Arman 
 
