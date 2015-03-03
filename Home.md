@@ -13,4 +13,4 @@
 --------
 > *"Ralph's Membership RipOff"* - *IGN*  
 > *"It's like Skyrim with code blocks"* - *Machinima*  
-> *"SCRUM MASTER AT WORK HERE, REDEFINING CAPITALIZATION ERRORS *cougharmancough*"* - *Dan*  
+> *"Someone bring me nachos plz"* - *Dan*  
