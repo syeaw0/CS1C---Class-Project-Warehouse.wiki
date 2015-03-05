@@ -7,6 +7,5 @@ Attributes
 
 Methods
 ------------------------------
-+ LoadMember(inFile: ifstream)
 + SetRebate(aRebate: float)
 + GetRebate(): float
