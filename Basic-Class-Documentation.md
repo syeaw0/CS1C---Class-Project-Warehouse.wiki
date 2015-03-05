@@ -6,7 +6,7 @@ Basic
 - totalSpent: float
 - type:       MemberType
 - next:       Basic*
-=======================================
+
 + SetName(aName: string)
 + SetId(anId: int)
 + SetExpiration(aDate: Date)
