@@ -8,8 +8,8 @@
 
 * **TEAM MEMBER -** Jacob  
 
-![Hue](http://i.imgur.com/rjacEjn.jpg)
-"Friend's shouldn't touch other friend's privates" - Jerry
+![Hue](http://i.imgur.com/rjacEjn.jpg)  
+>"Friend's shouldn't touch other friend's privates" - Jerry
 
 --------
 > *"Ralph's Membership RipOff"* - *IGN*  
