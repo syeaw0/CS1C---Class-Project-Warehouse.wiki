@@ -8,7 +8,7 @@
 
 * **TEAM MEMBER -** Jacob  
 
-
+"Friend's shouldn't touch other friend's privates" - Jerry
 
 --------
 > *"Ralph's Membership RipOff"* - *IGN*  
