@@ -6,6 +6,7 @@ Attributes
 - totalSpent: float
 - type:       MemberType
 - next:       Basic*
+
 Methods
 ----------------------------------------
 + SetName(aName: string)
