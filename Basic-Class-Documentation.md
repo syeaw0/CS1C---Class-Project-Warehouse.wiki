@@ -1,4 +1,4 @@
-Basic
+Attributes
 ---------------------------------------
 - name:       string
 - id:         int
@@ -6,7 +6,8 @@ Basic
 - totalSpent: float
 - type:       MemberType
 - next:       Basic*
-
+Methods
+----------------------------------------
 + SetName(aName: string)
 + SetId(anId: int)
 + SetExpiration(aDate: Date)
