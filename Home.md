@@ -14,4 +14,4 @@
 --------
 > *"Ralph's Membership RipOff"* - *IGN*  
 > *"It's like Skyrim with code blocks"* - *Machinima*  
-> *"I CALLED IT! *"* - *Dan*  
+> *"Revelations 1: Thou shall not end thy file if thoust file hasth not end of file.*"* - *Dan*  
