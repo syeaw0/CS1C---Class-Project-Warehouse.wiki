@@ -14,4 +14,4 @@
 --------
 > *"Ralph's Membership RipOff"* - *IGN*  
 > *"It's like Skyrim with code blocks"* - *Machinima*  
-> *"ALL UNDER CONTROL, DO NOT PANIC GUYS,* ***DO NOT PANIC*** *"* - *Dan*  
+> *"I CALLED IT! *"* - *Dan*  
