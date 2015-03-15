@@ -14,4 +14,4 @@
 --------
 > *"Ralph's Membership RipOff"* - *IGN*  
 > *"It's like Skyrim with code blocks"* - *Machinima*  
-> *"The more I look at this the more hopeless it seems to get all requirements met...*"* - *Dan*  
+> *"The more I look at this the more hopeless it seems to get all requirements met..."* - *Dan*  
